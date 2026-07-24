@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Math for Kids</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="sky">
+        <div class="sun"></div>
+        <div class="cloud cloud-a"></div>
+        <div class="cloud cloud-b"></div>
+        <div class="cloud cloud-c"></div>
+        <div class="cloud cloud-d"></div>
+        <div class="cloud cloud-e"></div>
+        <div class="cloud cloud-f"></div>
+    </div>
+
+    <main class="page">
+        <header class="page-header">
+            <span class="badge">🚀 Number Adventure</span>
+            <h1>Math for Kids</h1>
+            <p class="subtitle">Solve all four, then hit check!</p>
+        </header>
+
+        <section class="board" aria-label="Math problems">
+
+            <article class="card card--add">
+                <div class="card-top">
+                    <span class="op-badge">＋</span>
+                    <span class="op-name">Addition</span>
+                </div>
+                <div class="equation">
+                    <span class="tile" id="n1">_</span>
+                    <span class="sign">+</span>
+                    <span class="tile" id="n2">_</span>
+                    <span class="sign">=</span>
+                    <input type="number" id="answer1" class="answer-input" inputmode="numeric" aria-label="Addition answer">
+                    <span class="feedback" id="feedback1" aria-live="polite"></span>
+                </div>
+            </article>
+
+            <article class="card card--subtract">
+                <div class="card-top">
+                    <span class="op-badge">−</span>
+                    <span class="op-name">Subtraction</span>
+                </div>
+                <div class="equation">
+                    <span class="tile" id="n3">_</span>
+                    <span class="sign">−</span>
+                    <span class="tile" id="n4">_</span>
+                    <span class="sign">=</span>
+                    <input type="number" id="answer2" class="answer-input" inputmode="numeric" aria-label="Subtraction answer">
+                    <span class="feedback" id="feedback2" aria-live="polite"></span>
+                </div>
+            </article>
+
+            <article class="card card--multiply">
+                <div class="card-top">
+                    <span class="op-badge">×</span>
+                    <span class="op-name">Multiplication</span>
+                </div>
+                <div class="equation">
+                    <span class="tile" id="n5">_</span>
+                    <span class="sign">×</span>
+                    <span class="tile" id="n6">_</span>
+                    <span class="sign">=</span>
+                    <input type="number" id="answer3" class="answer-input" inputmode="numeric" aria-label="Multiplication answer">
+                    <span class="feedback" id="feedback3" aria-live="polite"></span>
+                </div>
+            </article>
+
+            <article class="card card--divide">
+                <div class="card-top">
+                    <span class="op-badge">÷</span>
+                    <span class="op-name">Division</span>
+                </div>
+                <div class="equation">
+                    <span class="tile" id="n7">_</span>
+                    <span class="sign">÷</span>
+                    <span class="tile" id="n8">_</span>
+                    <span class="sign">=</span>
+                    <input type="number" id="answer4" class="answer-input" inputmode="numeric" aria-label="Division answer">
+                    <span class="feedback" id="feedback4" aria-live="polite"></span>
+                </div>
+            </article>
+
+        </section>
+
+        <div class="actions">
+            <button id="generate" class="btn btn-ghost">🎲 New Numbers</button>
+            <button id="check" class="btn btn-primary">✓ Check Answers</button>
+        </div>
+    </main>
+
+    <!-- Popup (replaces alert) -->
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="confetti-field" id="confettiField"></div>
+        <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+            <div class="modal-icon" id="modalIcon">🌟</div>
+            <h2 id="modalTitle">Correct!</h2>
+            <p id="modalMessage">You solved every problem. Nice work!</p>
+            <button id="modalClose" class="btn btn-primary">Keep Going</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
